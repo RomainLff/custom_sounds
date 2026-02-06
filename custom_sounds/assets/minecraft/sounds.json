@@ -1,0 +1,10 @@
+{
+  "npc.emotions": {
+    "sounds": [
+      {
+        "name": "npc/emotions",
+        "stream": false
+      }
+    ]
+  }
+}
